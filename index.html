@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="h-screen flex justify-center items-center bg-gray-600 hover:cursor-pointer"
+  >
+    <div class="bg-gray-300 rounded w-[600px] min-h-[300px] hover:bg-gray-100">
+      <div class="flex">
+       <textarea name="" id="input" class="h-[60px] border border-3 border-blue-300 w-[95%] mx-auto bg-white my-3 rounded"></textarea>
+      </div>
+      <div class="h-[50px] w-[95%] mx-auto">
+        <button
+          class="bg-gray-800 hover:bg-gray-400 w-[44px] rounded text-white"
+        onclick="typeKey('1')">
+          1
+        </button>
+        <button
+          class="bg-gray-800 hover:bg-gray-400 w-[44px] rounded text-white"
+        onclick="typeKey('2')">
+          2
+        </button>
+        <button
+          class="bg-gray-800 hover:bg-gray-400 w-[44px] rounded text-white"
+        onclick="typeKey('3')">
+          3
+        </button>
+        <button
+          class="bg-gray-800 hover:bg-gray-400 w-[44px] rounded text-white"
+        onclick="typeKey('4')">
+          4
+        </button>
+        <button
+          class="bg-gray-800 hover:bg-gray-400 w-[44px] rounded text-white"
+        onclick="typeKey('5')">
+          5
+        </button>
+        <button
+          class="bg-gray-800 hover:bg-gray-400 w-[44px] rounded text-white"
+        onclick="typeKey('6')">
+          6
+        </button>
+        <button
+          class="bg-gray-800 hover:bg-gray-400 w-[44px] rounded text-white"
+        onclick="typeKey('7')">
+          7
+        </button>
+        <button
+          class="bg-gray-800 hover:bg-gray-400 w-[44px] rounded text-white"
+        onclick="typeKey('8')">
+          8
+        </button>
+        <button
+          class="bg-gray-800 hover:bg-gray-400 w-[44px] rounded text-white"
+        onclick="typeKey('9')">
+          9
+        </button>
+        <button
+          class="bg-gray-800 hover:bg-gray-400 w-[44px] rounded text-white"
+        onclick="typeKey('0')">
+          0
+        </button>
+        <button class="bg-black hover:bg-gray-400 w-[85px] rounded text-white" onclick="backSpace()">
+          backspace
+        </button>
+      </div>
+      <div class="h-[50px] w-[95%] mx-auto gap-2px text-white">
+        <button class="bg-gray-800 hover:bg-gray-400 w-[49px] rounded"onclick="typeKey('-')">
+          -
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[48px] rounded"onclick="typeKey('+')">
+          +
+        </button>
+        <button
+          class="hover:bg-gray-400 w-[47px] rounded bg-gray-800 text-white" onclick="typeKey('!')"
+        >
+          !
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[48px] rounded"onclick="typeKey('@')">
+          @
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[47px] rounded"onclick="typeKey('#')">
+          #
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[47px] rounded"onclick="typeKey('$')">
+          $
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[47px] rounded"onclick="typeKey('%')">
+          %
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[47px] rounded"onclick="typeKey('^')">
+          ^
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[48px] rounded"onclick="typeKey('&')">
+          &
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[48px] rounded"onclick="typeKey('*')">
+          *
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[49px] rounded"onclick="typeKey('_')">
+          _
+        </button>
+      </div>
+      <div class="h-[50px] w-[95%] mx-auto text-white">
+        <button class="bg-black hover:bg-gray-400 w-[86px] rounded" onclick="capsLock()">
+          Caps
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[35px] rounded"onclick="typeKey('Q')">
+          Q
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[35px] rounded"onclick="typeKey('W')">
+          W
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[35px] rounded"onclick="typeKey('E')">
+          E
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[35px] rounded"onclick="typeKey('R')">
+          R
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[35px] rounded"onclick="typeKey('T')">
+          T
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[35px] rounded"onclick="typeKey('Y')">
+          Y
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[35px] rounded"onclick="typeKey('U')">
+          U
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[35px] rounded"onclick="typeKey('I')">
+          I
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[35px] rounded"onclick="typeKey('O')">
+          O
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[35px] rounded"onclick="typeKey('P')">
+          P
+        </button>
+        <button class="bg-black hover:bg-gray-400 w-[85px] rounded" onclick="handleEnter()">
+          Enter
+        </button>
+      </div>
+      <div class="h-[50px] w-[95%] mx-auto text-white">
+        <button class="bg-gray-800 hover:bg-gray-400 w-[60px] rounded"onclick="typeKey('A')">
+          A
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[59px] rounded"onclick="typeKey('S')">
+          S
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[59px] rounded"onclick="typeKey('D')">
+          D
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[59px] rounded"onclick="typeKey('F')">
+          F
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[59px] rounded"onclick="typeKey('G')">
+          G
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[59px] rounded"onclick="typeKey('H')">
+          H
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[59px] rounded"onclick="typeKey('J')">
+          J
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[59px] rounded"onclick="typeKey('K')">
+          K
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[60px] rounded"onclick="typeKey('L')">
+          L
+        </button>
+      </div>
+      <div class="h-[50px] w-[95%] mx-auto text-white">
+        <button class="bg-gray-800 hover:bg-gray-400 w-[60px] rounded"onclick="typeKey('Z')">
+          Z
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[60px] rounded"onclick="typeKey('X')">
+          X
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[60px] rounded"onclick="typeKey('C')">
+          C
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[60px] rounded"onclick="typeKey('V')">
+          V
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[60px] rounded"onclick="typeKey('B')">
+          B
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[60px] rounded"onclick="typeKey('N')">
+          N
+        </button>
+        <button class="bg-gray-800 hover:bg-gray-400 w-[60px] rounded"onclick="typeKey('M')">
+          M
+        </button>
+        <button class="bg-black hover:bg-gray-400 w-[118px] rounded" onclick="addSpace()">
+          Space
+        </button>
+      </div>
+    </div>
+  </body>
+  <script src="./script.js"></script>
+</html>
